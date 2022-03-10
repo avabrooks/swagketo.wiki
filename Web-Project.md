@@ -22,6 +22,10 @@ Project Description, Ideas, Wires, Success idea
 # Project Description 
 * LinkDN
     - This is a networking platform where students of Del Norte High School can make profiles that allows students to connect and find common interests through similar career pathways. 
+    - Services:
+         - Profile creation with customizable features(bio, profile picture, classes taken, etc.)
+         - Grade calculator
+         - 
 
 
 # Wiring 
