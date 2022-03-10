@@ -19,3 +19,11 @@ Project Description, Ideas, Wires, Success idea
     - System for Amani to be able to contact the head, advisors, etc. 
     - Sponsor = Amani 
 
+# Project Description 
+
+
+# Wiring 
+
+
+
+# Success Ideas 
