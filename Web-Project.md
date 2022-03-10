@@ -27,3 +27,8 @@ Project Description, Ideas, Wires, Success idea
 
 
 # Success Ideas 
+* [Linkedin](https://www.linkedin.com/) 
+    - Platform for students: PUSD linkedin, sort by classes, 
+    - Rogerhub, grade generator  
+    - More DN specific = can contact principal 
+    - Sponsored by PUSD!
