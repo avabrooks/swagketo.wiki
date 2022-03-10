@@ -9,3 +9,7 @@ Project Description, Ideas, Wires, Success idea
 * Squirrel website
     - Can upload pictures of squirrels 
     - Theme song: Squirrel's in my pants - Phineas & Ferb
+    - Sponsor = Boys & Girls club 
+* Girls Scouts
+    - Reselling cookies
+    - Uploading ideas for projects 
