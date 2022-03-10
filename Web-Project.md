@@ -13,3 +13,7 @@ Project Description, Ideas, Wires, Success idea
 * Girls Scouts
     - Buying cookies & reselling cookies to foreign countries
     - Uploading ideas for projects 
+* Second Serve Revamp
+    - Network, social media 
+    - System for Amani to be able to contact the head, advisors, etc. 
+    - Sponsor = Amani 
