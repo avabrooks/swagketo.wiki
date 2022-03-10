@@ -11,5 +11,5 @@ Project Description, Ideas, Wires, Success idea
     - Theme song: Squirrel's in my pants - Phineas & Ferb
     - Sponsor = Boys & Girls club 
 * Girls Scouts
-    - Reselling cookies
+    - Buying cookies & reselling cookies to foreign countries
     - Uploading ideas for projects 
