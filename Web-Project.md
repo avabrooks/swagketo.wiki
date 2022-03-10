@@ -10,10 +10,11 @@ Project Description, Ideas, Wires, Success idea
     - Can upload pictures of squirrels 
     - Theme song: Squirrel's in my pants - Phineas & Ferb
     - Sponsor = Boys & Girls club 
-* Girls Scouts
+* Girl Scouts
     - Buying cookies & reselling cookies to foreign countries
     - Uploading ideas for projects 
 * Second Serve Revamp
     - Network, social media 
     - System for Amani to be able to contact the head, advisors, etc. 
     - Sponsor = Amani 
+
