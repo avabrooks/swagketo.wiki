@@ -20,6 +20,8 @@ Project Description, Ideas, Wires, Success idea
     - Sponsor = Amani 
 
 # Project Description 
+* LinkDN
+    - This is a networking platform where students of Del Norte High School can make profiles that allows students to connect and find common interests through similar career pathways. 
 
 
 # Wiring 
