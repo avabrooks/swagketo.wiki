@@ -2,4 +2,10 @@ Project Description, Ideas, Wires, Success idea
 
 # Project Ideas
 * [Linkedin](https://www.linkedin.com/) 
-    - PUSD linkedin, sort by classes?
+    - Platform for students: PUSD linkedin, sort by classes, 
+    - Rogerhub, grade generator 
+    - Sponsored by PUSD! 
+    - More DN specific = can contact principal 
+* Squirrel website
+    - Can upload pictures of squirrels 
+    - Theme song: Squirrel's in my pants - Phineas & Ferb
