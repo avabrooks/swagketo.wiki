@@ -7,4 +7,4 @@ Welcome to the swagketo wiki!
 # Individual Repos:
 * [Ava](https://github.com/avabrooks/avarepo/wiki)
 * [Sarah](https://github.com/sarahwxie/csatrimester3)
-[Risa](https://github.com/risaiwazaki/personaltech/wiki)
+* [Risa](https://github.com/risaiwazaki/personaltech/wiki)
