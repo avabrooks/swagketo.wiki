@@ -29,7 +29,7 @@ Project Description, Ideas, Wires, Success idea
 
 
 # Wiring 
-### Templates:
+## Templates:
  * index.html
  * layout.html
     - implement elements of SCSS
@@ -39,9 +39,9 @@ Project Description, Ideas, Wires, Success idea
     - body
 
 
-### Design Plan: 
+## Design Plan: 
 
-### Covering SASS
+## Covering SASS
  * Resources:
    * [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template)
    * [Customizing SASS](https://getbootstrap.com/docs/5.0/customize/sass/)
