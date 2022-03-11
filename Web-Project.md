@@ -25,11 +25,11 @@ Project Description, Ideas, Wires, Success idea
     - Services:
          - Profile creation with customizable features(bio, profile picture, classes taken, etc.)
          - Grade calculator
-         - Search for other students in the district
-         - See other club activities for district wide events 
+         - Search for other students in the school
+         - See other club activities for school wide events 
          - Connect with other students for various academic endeavours 
          - Chat with students
-         - Admin can make district-wide posts
+         - Admin can make school-wide posts
          - Class schedule connecter 
 
 
