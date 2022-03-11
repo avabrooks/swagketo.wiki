@@ -25,7 +25,9 @@ Project Description, Ideas, Wires, Success idea
     - Services:
          - Profile creation with customizable features(bio, profile picture, classes taken, etc.)
          - Grade calculator
-         - 
+         - Search for other students in the district
+         - See other club activities for district wide events 
+         - Connect with other students for various academic endeavours 
 
 
 # Wiring 
