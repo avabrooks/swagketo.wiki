@@ -2,6 +2,8 @@ Welcome to the swagketo wiki!
 
 # Team Roles: 
 * Deployment Manager: Risa 
+* Github Officer: Crystal Widjaja
+* Technical Officer: Sarah Xie
 # Project Owner: Ava Brooks
 
 # Individual Repos:
