@@ -28,6 +28,9 @@ Project Description, Ideas, Wires, Success idea
          - Search for other students in the district
          - See other club activities for district wide events 
          - Connect with other students for various academic endeavours 
+         - Chat with students
+         - Admin can make district-wide posts
+         - Class schedule connecter 
 
 
 # Wiring 
